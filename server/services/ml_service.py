@@ -121,7 +121,7 @@ def _build_categorizer_pipeline() -> Pipeline:
                 "clf",
                 LogisticRegression(
                     max_iter=1000,
-                    alpha=0.25,
+                    C=4.0,
                     class_weight="balanced",
                     random_state=42,
                 ),
